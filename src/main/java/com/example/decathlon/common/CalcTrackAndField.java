@@ -4,7 +4,7 @@ public class CalcTrackAndField {
 
 	private int result;
 
-	// Calculates points for field discipline.
+	// Calculates points for field discipline. INT(A(P — B)C)
 	public int calculateField(double A, double B, double C, double distance) {
 		result = (int) (A * Math.pow((distance - B), C));
 		return result;
